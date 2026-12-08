@@ -1,3 +1,10 @@
+# [3.6.0](https://github.com/mll-lab/eslint-config/compare/v3.5.0...v3.6.0) (2026-12-08)
+
+
+### Features
+
+* allow async JSX callbacks in no-misused-promises ([#22](https://github.com/mll-lab/eslint-config/issues/22)) ([8f6be6f](https://github.com/mll-lab/eslint-config/commit/8f6be6f8bb1b6fe6f26a2e275e8de25e2b708053))
+
 # [3.5.0](https://github.com/mll-lab/eslint-config/compare/v3.4.1...v3.5.0) (2026-11-09)
 
 
