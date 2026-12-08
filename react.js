@@ -42,6 +42,11 @@ module.exports = {
     'react/state-in-constructor': 'off',
     'react/static-property-placement': ['error', 'static public field'],
 
+    '@typescript-eslint/no-misused-promises': [
+      'error',
+      { checksVoidReturn: { attributes: false } }, // callers of JSX callbacks ignore a returned promise
+    ],
+
     // Not always accurate, but should be explicitly ignored to not trash the log
     'react-hooks/exhaustive-deps': 'error',
     'react-hooks/rules-of-hooks': 'error',
